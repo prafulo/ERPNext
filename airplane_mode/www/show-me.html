@@ -1,0 +1,24 @@
+<div style="text-align: center; padding: 50px;">
+    <h1>Show Me Colors</h1>
+    
+    <!-- Color Rectangle -->
+    <div style="
+        width: 300px; 
+        height: 200px; 
+        background-color: {{ frappe.form_dict.get('color', 'black') }}; 
+        border: 2px solid #333;
+        margin: 30px auto;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    ">
+    </div>
+    
+    <h2>Color: {{ (frappe.form_dict.get('color', 'black')).title() }}</h2>
+    
+    <div style="margin-top: 30px;">
+        <p><strong>Try these URLs:</strong></p>
+        <p><a href="/show-me?color=red">Red Rectangle</a></p>
+        <p><a href="/show-me?color=green">Green Rectangle</a></p>
+        <p><a href="/show-me?color=blue">Blue Rectangle</a></p>
+        <p><a href="/show-me">Default (Black)</a></p>
+    </div>
+</div>

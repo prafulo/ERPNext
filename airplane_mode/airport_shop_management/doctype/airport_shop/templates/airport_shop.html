@@ -1,0 +1,27 @@
+{% extends "templates/web.html" %}
+
+{% block page_content %}
+ <!--<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/picnic">-->
+<div class="container">
+<h4>Title: {{ title }}</h3>
+<div class="card">
+        <div class="col-md-6">
+            <p><strong>Shop Number:</strong> {{doc.shop_number}}</p>
+            <p><strong>Airport:</strong> {{ doc.airport_name }}</p>
+            <p><strong>Location:</strong> {{ doc.shop_location }}</p>
+            <p><strong>Physical Area:</strong> {{ doc.physical_area }}</p>
+            <p><strong>Shop Type:</strong> {{ doc.shop_type }}</p>
+            <p><strong>Shop Status:</strong> {{ doc.status }}</p>
+
+           <div style="margin: 30px 0;">
+          <button type="button"><a href="/book-shop-web-form/new?shop_number={{doc.shop_number}}&airport_name={{doc.airport_name}}&physical_area={{doc.physical_area}}&shop_location={{doc.shop_location}}&shop_type={{doc.shop_type}}&status={{doc.status}}&route=shop">
+            Book Shop
+        </a></button>
+    </div>
+        </div> 
+    </div>
+ </div>
+
+{% endblock %}
+
+<!-- this is a sample default web page template -->

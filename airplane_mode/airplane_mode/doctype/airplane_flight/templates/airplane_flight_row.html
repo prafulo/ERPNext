@@ -1,0 +1,12 @@
+<div>
+	<a href="{{ doc.route }}">{{ doc.title or doc.name }}</a>
+</div>
+<!-- this is a sample default list template -->
+<div>
+    {{ frappe.get_doc("Airplane", doc.airplane).airline }} |
+    {{ frappe.utils.format_date(doc.date_of_departure, "d MMMM, YYYY") }} |
+    {{ doc.source_airport_code }} → {{ doc.destination_airport_code }} |
+    {{ frappe.utils.format_duration(doc.duration) }}
+    <a href="{{ doc.route }}">View Flight</a>
+</div>
+

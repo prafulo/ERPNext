@@ -1,0 +1,10 @@
+<!-- this is a sample default list template -->
+<div class="card">
+    <p><strong>Shop Number:</strong> <a href="{{ doc.route }}">{{ doc.title or doc.name }}</a> </p>
+    <p><strong>Airport:</strong>  {{ doc.airport_name }}</p>
+    <p><strong>Shop Type:</strong>  {{ doc.shop_type }}</p>
+  <footer>
+   <p> <button type="button"><a href="{{ doc.route }}">View Shop Detail</a></button></p>
+  <p><hr/></p>
+</footer>
+</div>

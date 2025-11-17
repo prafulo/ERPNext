@@ -5,6 +5,12 @@ app_description = "Management of Airplane System"
 app_email = "prafulo@globizs.com"
 app_license = "mit"
 
+# Modules list
+app_modules = [
+    "Airplane Mode",
+    "Airport Shop Management"
+]
+
 # Apps
 # ------------------
 
@@ -148,7 +154,7 @@ app_license = "mit"
 # Scheduled Tasks
 # ---------------
 
-# scheduler_events = {
+scheduler_events = {
 # 	"all": [
 # 		"airplane_mode.tasks.all"
 # 	],
@@ -161,10 +167,11 @@ app_license = "mit"
 # 	"weekly": [
 # 		"airplane_mode.tasks.weekly"
 # 	],
-# 	"monthly": [
+ 	"monthly": [
 # 		"airplane_mode.tasks.monthly"
-# 	],
-# }
+        "airplane_mode.airport_shop_management.utils.send_monthly_rent_reminders"
+ 	],
+ }
 
 # Testing
 # -------
@@ -241,4 +248,20 @@ app_license = "mit"
 # default_log_clearing_doctypes = {
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
+
+# hooks.py
+web_include_css = [
+    "/assets/airplane_mode/css/picnic.css"
+]
+
+# If you also want it available in the desk/app
+app_include_css = [
+    "/assets/airplane_mode/css/picnic.css"
+]
+fixtures = [
+    {
+        "dt": "Shop Type"
+    }
+]
+
 

@@ -1,0 +1,88 @@
+{
+ "actions": [],
+ "autoname": "autoincrement",
+ "creation": "2025-09-27 16:10:51.653599",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "shop_contract",
+  "payment_mode",
+  "receipt_number",
+  "column_break_pefh",
+  "amount_paid",
+  "payment_date"
+ ],
+ "fields": [
+  {
+   "fetch_from": "tenant_name.tenant",
+   "fieldname": "shop_contract",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Shop Cotract",
+   "options": "Shop Contract",
+   "reqd": 1
+  },
+  {
+   "fieldname": "payment_mode",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Payment Mode",
+   "options": "Cash\nGpay\nDebit Card\nCredit Card\nNet Banking",
+   "reqd": 1
+  },
+  {
+   "fieldname": "receipt_number",
+   "fieldtype": "Data",
+   "label": "Receipt Number"
+  },
+  {
+   "fieldname": "column_break_pefh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amount_paid",
+   "fieldtype": "Currency",
+   "label": "Amount Paid",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "payment_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Payment Date",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-04 07:56:09.825720",
+ "modified_by": "Administrator",
+ "module": "Airport Shop Management",
+ "name": "Shop Payment",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "shop_contract",
+ "track_changes": 1,
+ "translated_doctype": 1
+}

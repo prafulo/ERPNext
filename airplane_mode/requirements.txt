@@ -1,0 +1,5 @@
+# No specific requirements - Frappe will be installed separately by bench
+# Add any additional Python dependencies here, one per line
+# Example:
+# pandas>=1.0.0
+# requests>=2.25.0
